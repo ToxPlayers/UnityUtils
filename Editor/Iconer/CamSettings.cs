@@ -1,4 +1,4 @@
-#if ODIN_INSPECTOR && UNITY_EDITOR
+#if UNITY_EDITOR
 using Sirenix.OdinInspector;
 using System;
 using UnityEngine;

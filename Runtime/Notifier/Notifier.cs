@@ -2,8 +2,9 @@ using UnityEngine;
 using Sirenix.OdinInspector; 
 using UnityEngine.Events;
 using System;
-using UnityInternalExpose; 
+using UnityInternalExpose;
 
+[Serializable]
 public abstract class ReadOnlyNotifier<T>
 {
     public abstract T GetValue();
@@ -28,9 +29,7 @@ public class Notifier<T> : ReadOnlyNotifier<T> {
     public override T PreviousValue => _prevValue;
     public int ListenerCount => _onChange.GetListenerCount() + _onChangeSingle.GetListenerCount();
     [ShowInInspector, HideLabel, PropertyOrder(-10)]
-#if ODIN_INSPECTOR
     [SuffixLabel("@" + nameof(ListenerCount), SdfIconType.EarFill)]
-#endif
     public new T Value
     {
         get => _value;
