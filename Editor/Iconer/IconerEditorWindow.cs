@@ -1,4 +1,4 @@
-#if ODIN_INSPECTOR && UNITY_EDITOR
+#if UNITY_EDITOR
 using Sirenix.OdinInspector;
 using Sirenix.OdinInspector.Editor;
 using Sirenix.Utilities.Editor;
@@ -462,5 +462,6 @@ namespace EditorIconer
 
         }
     }
+}
 #endif
-                }
+
