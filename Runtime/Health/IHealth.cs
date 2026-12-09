@@ -1,16 +1,6 @@
 ﻿using UnityEngine;
-#if ODIN_INSPECTOR
-using Sirenix.OdinInspector;
-#else
-using TriInspector;
-#endif
-#if ODIN_INSPECTOR
+using Sirenix.OdinInspector; 
 using HideInEdit = Sirenix.OdinInspector.HideInEditorModeAttribute;
-#else 
-using HideInEdit = TriInspector.HideInEditModeAttribute;
-#endif
-using UnityEngine.Events;
-
 public interface IHealth 
 { 
 	public float MaxValue { get; }

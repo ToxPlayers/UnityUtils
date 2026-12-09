@@ -1,21 +1,10 @@
 using System;
 using System.Threading;
 using UnityEngine;
-#if ODIN_INSPECTOR
 using Sirenix.OdinInspector;
 using System.Collections.Generic;
-using UnityEditor;
-
-
-#else
-using TriInspector;
-#endif
-
-#if ODIN_INSPECTOR
+using UnityEditor; 
 using HideInEdit = Sirenix.OdinInspector.HideInEditorModeAttribute;
-#else
-using HideInEdit = TriInspector.HideInEditModeAttribute;
-#endif
  
  
 [Serializable]

@@ -1,11 +1,7 @@
 using UnityEngine;
 using System;
 using System.Collections.Generic;
-#if ODIN_INSPECTOR
 using Sirenix.OdinInspector;
-#else
-using TriInspector;
-#endif
 using UnityEditor;
 using UnityEngine.Events;
 using System.Collections;

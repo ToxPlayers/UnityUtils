@@ -1,9 +1,5 @@
 using UnityEngine;
-#if ODIN_INSPECTOR
 using Sirenix.OdinInspector;
-#else
-using TriInspector;
-#endif
 namespace SingletonBehaviors
 {
     public abstract class SingletonMono : MonoBehaviour

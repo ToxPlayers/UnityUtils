@@ -1,9 +1,5 @@
 ﻿using System;
-#if ODIN_INSPECTOR
-using Sirenix.OdinInspector;
-#else
-using TriInspector;
-#endif
+using Sirenix.OdinInspector; 
 using UnityEngine;
 
 [Serializable]

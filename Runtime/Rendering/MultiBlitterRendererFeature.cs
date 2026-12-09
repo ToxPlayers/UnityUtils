@@ -5,11 +5,7 @@ using UnityEngine.Rendering.Universal;
 using UnityEngine.Rendering.RenderGraphModule;
 using System.Collections.Generic;
 using UnityEngine.Rendering.RenderGraphModule.Util;
-#if ODIN_INSPECTOR
 using Sirenix.OdinInspector;
-#else
-using TriInspector;
-#endif
 [Serializable]
 public class BlitRequest
 {
