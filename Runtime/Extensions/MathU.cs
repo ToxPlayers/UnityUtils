@@ -427,7 +427,11 @@ static public class MathU
     /// <param name="rotation"></param>
     /// <returns></returns>
     [MethodImpl(INLINED)]
-    static public Quaternion InverseTransformRotation(this Transform tf, in Quaternion rotation) => Quaternion.Inverse(tf.rotation) * rotation;
+	static public Quaternion InverseTransformRotation(this Transform tf, in Quaternion rotation) {
+		if(tf.parent)
+			return Quaternion.Inverse(tf.parent.rotation) * rotation;
+		return rotation;
+	}
     [MethodImpl(INLINED)]
     static public Quaternion Inverse(this in Quaternion quaternion) => Quaternion.Inverse(quaternion);
     [BurstCompile]
